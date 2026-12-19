@@ -1,0 +1,176 @@
+version: "v0.4"
+project:
+  name: "Logarithmic displacement of the blank RRRLL ant"
+  authors: ["Josh Miller"]
+  responsible_maintainers: ["Josh Miller"]
+  license: MIT
+  description: >-
+    On the infinite square grid, start at the origin facing north with all
+    visit counts zero. Each site cycles through three right
+    turns and two left turns. For every positive integer T, we bound the
+    maximum site distance in the infinity norm through T moves above and
+    below by logarithmic functions of T. At least T/50 − 3 of the first T
+    pre-turn poses have the original unit square on the right. The main
+    contributions are the deterministic upper bound and the home-face
+    occupation bound. A direct visit-count proof supplies the lower bound.
+    Mixed rules were already known to be unbounded, and slow growth of this
+    rule had been measured. The result settles the order of growth from the
+    blank start and rules out an eventual highway. It is intended for
+    researchers in cellular automata and discrete dynamical systems. The
+    constants are explicit and far from sharp.
+classification:
+  arxiv: ["math.DS", "cs.DM"]
+  msc2020: ["37B15"]
+sources:
+  - title: "How far can a blank RRRLL ant get?"
+    authors: ["Josh Miller"]
+    type: original-proof
+    relationship: other
+    location: "Solution.lean"
+    note: "First presented by this formalization, to our knowledge. PROOF.md gives the written account of the same argument. The logarithmic lower order was already implied by the separated clock theorem listed below."
+  - title: "Optimal separated clocks for cyclic Langton ants"
+    authors: ["Josh Miller"]
+    type: paper
+    relationship: background
+    location: "https://github.com/josh150/langton-separated-clocks/blob/b963550442e85f7870bfa06ff5e691fd81a0d8e3/paper/MANUSCRIPT.md#L50-L60"
+    note: >-
+      Section 3, Theorem 2, already implies logarithmic lower growth.
+      All T moves fit in the square of side 2M + 1 for record M, so the
+      earlier upper bound on clock span bounds T exponentially in M.
+      It gives no logarithmic ceiling on M. This development proves the
+      lower direction directly without importing the earlier formalization.
+  - title: "Turmite rule census"
+    authors: ["Tim McNamara"]
+    type: other
+    relationship: background
+    location: "https://github.com/timclicks/turmite-autoresearch/blob/e380b1ee9190a018428fb4fe224582035bc06da7/research-outputs/data-papers/rule-census/rule_census.csv"
+    note: "Earlier computational survey of generalized Langton ant rules."
+  - title: "Survivor slow growers, logarithmic and power-law fits"
+    authors: ["Tim McNamara"]
+    type: other
+    relationship: background
+    location: "https://github.com/timclicks/turmite-autoresearch/blob/e380b1ee9190a018428fb4fe224582035bc06da7/experiments/active/2026-11-survivor-slow-growers/results/growth_fit.csv#L90"
+    note: >-
+      The November 2026 experiment tested a logarithmic model. Row 90 gives
+      RRRLL bounding-box sides of 35, 42, 49, 56 and 64 at successive powers
+      of ten from 10⁷ through 10¹¹ moves. The individual fit was ambiguous.
+      See the study design at https://github.com/timclicks/turmite-autoresearch/blob/7ee107391a15b6ab7bdd7b28ebbfd3288c4457c0/experiments/active/2026-11-survivor-slow-growers/README.md#L92-L125
+      and the qualifications at https://github.com/timclicks/turmite-autoresearch/blob/7ee107391a15b6ab7bdd7b28ebbfd3288c4457c0/experiments/active/2026-11-survivor-slow-growers/README.md#L275-L286
+  - title: "Slow ants and the Ising model"
+    authors: ["rayhandestian"]
+    type: other
+    relationship: background
+    location: "https://github.com/rayhandestian/slow-ants/tree/362ea7e0e731ffb04584599e8aca2f2d5facdd85"
+    note: >-
+      Public repository dated 15 November 2026, described there as produced
+      by an AI model and not checked by a human. It measures the decay of
+      RRRLL visits by row and gives a heuristic for logarithmic radius
+      growth. Step 2 of docs/derivation.md argues the odd-vertex parity
+      property for a general class of walks. Its conclusions for the blank
+      walk on the infinite grid rest on stated assumptions.
+  - title: "Ants on the highway"
+    authors: ["Anahí Gajardo", "Victor Lutfalla", "Michaël Rao"]
+    type: paper
+    relationship: background
+    location: "https://arxiv.org/pdf/2409.10124#page=3"
+    note: >-
+      Page 3 explains qualitative unboundedness for mixed words from
+      arbitrary initial configurations using fixed arrival axes and corners.
+  - title: "Further Travels with My Ant"
+    authors: ["David Gale", "Jim Propp", "Scott Sutherland", "Serge Troubetzkoy"]
+    type: paper
+    relationship: background
+    location: "https://arxiv.org/pdf/math/9501233#page=3"
+    note: >-
+      Section 3 represents the path as arcs around cell corners with Truchet
+      tiles and credits the key idea to Bernd Rümmler. Section 4 uses degree
+      parity in a graph of tile diagonals for rules with even cyclic runs.
+      RRRLL has an odd run and falls outside that recurrence theorem.
+  - title: "Maximal Separated Phase Clocks and Spatial Charges for Cyclic Langton Ants"
+    authors: ["Hao Ke"]
+    type: paper
+    relationship: background
+    location: "https://zenodo.org/records/23844710"
+    note: >-
+      Version 0.1.1, Theorem 6.1, pp. 6–7. The even-L dual following
+      equation (17) gives the face invariant used here. For RRRLL a corner
+      is marked exactly at phase 4. The active face away from home has
+      an odd number of marked corners. Lean proves the needed parity
+      property from the walk.
+  - title: "An Ant on the Clock: Exponential Escape Bounds for Langton’s Ant"
+    authors: ["Hao Ke"]
+    type: paper
+    relationship: background
+    location: "https://zenodo.org/records/23844652"
+    note: >-
+      Version 0.4.2, Theorem 2.1 and Lemma 3.1. The increasing clock gives
+      an exponential upper bound on time to exit a square for the classical
+      two-color ant.
+  - title: "langton-two-black, SquareCritical.lean"
+    authors: ["imfinn"]
+    type: other
+    relationship: background
+    location: "https://github.com/imfinn/langton-two-black/blob/1c3d0391f78ce208cb78dcd87e18e6b162116dfd/positive_speed/Langton/SquareCritical.lean#L54-L88"
+    note: >-
+      The Lean theorem unrestricted_square_critical bounds worst-case
+      square exit time for the classical two-color rule. For the finite
+      certificate method see https://github.com/imfinn/langton-two-black/blob/1c3d0391f78ce208cb78dcd87e18e6b162116dfd/positive_speed/GROWTH.md#L45-L94
+related_formalizations:
+  - id: "https://github.com/josh150/langton-separated-clocks/commit/806a0a70184d3d6ba757c52768dc4f0355b20c9b"
+    relationship: other
+    note: "Josh Miller, Optimal separated clocks for cyclic Langton ants. Its clock range bound already implies the logarithmic lower order. This development proves that order directly and imports no proofs from it."
+status:
+  scope: >-
+    Blank RRRLL on the integer plane for T ≥ 1. M is the largest site
+    infinity norm at times 0 through T. H counts times 0 through T−1
+    when the unit square to the right of the incoming heading has northwest
+    corner (0,0), including consecutive ticks regardless of corner phases.
+    The logarithmic lower bound concerns the record. Convergence of the
+    home fraction and recurrence of entries with all four corners unmarked
+    remain outside the claims. The constants are not sharp. The README
+    compares them with a separate simulation to T = 10⁹.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      models: ["Anthropic Claude Opus 5.5", "Anthropic Claude Fable 5.2", "OpenAI Codex"]
+      framework: "Josh Miller’s Wander project and follow-up AI sessions"
+      tool_setup: >-
+        Claude sessions explored ant rules and reproduced slow growth.
+        Codex sessions developed the reduction, crossing estimates, finite
+        search, traffic argument, Lean proofs and release interface.
+        Claude and Codex sessions reviewed the reasoning. A separate Codex
+        session compared the results with earlier literature and code. Exact model
+        versions for all sessions were not recorded here.
+      prompting_notes: "Investigate the blank walk, explore worm algorithms, prove bounds, formalize and audit the result."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "Local Lean and remote inference"
+review:
+  status: agent-reviewed
+  reviewers: ["OpenAI Codex", "Anthropic Claude"]
+  notes: "AI review of the mathematical argument, formal development and related work through 18 December 2026. No independent human review claimed. Counts exclude the two intentional Challenge holes."
+fidelity:
+  divergences: >-
+    Lean checks integer powers with truncated natural subtraction and
+    floor binary logarithms. Real-log formulas in the README translate
+    the power inequalities. The lower estimate uses a sitewise visit count.
+alignment:
+  statements:
+    - source: "README, Exact bounds"
+      lean: Blank.logarithmicGrowth
+      module: Solution
+      status: proved
+      note: >-
+        Ant.logarithmicGrowth gives T ≤ 50(H + 3),
+        50^(M−2) ≤ 49^(M−2) · T and T ≤ 20^(5M+1).
+    - source: "README, Binary logarithms"
+      lean: Blank.binaryOrder
+      module: Solution
+      status: proved
+      note: >-
+        Ant.binaryOrder gives b ≤ 25M + 5 and M ≤ 35b + 36
+        for b = ⌊log₂ T⌋.

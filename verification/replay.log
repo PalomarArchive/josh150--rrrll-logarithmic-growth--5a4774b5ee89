@@ -1,0 +1,74 @@
+Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Physical definitions and target signatures match.
+Checking Search
+Checking Root0
+'Worm.root0' does not depend on any axioms
+Checking Root1
+'Worm.root1' does not depend on any axioms
+Checking Check
+'Worm.root' does not depend on any axioms
+'Worm.maskCoverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Worm.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Worm.finiteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Worm.attained' does not depend on any axioms
+Checking Debit
+'Debit.partition' depends on axioms: [propext]
+'Debit.ownership' depends on axioms: [propext, Quot.sound]
+'Debit.crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Debit.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Debit.tailRights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Debit.prepared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Debit.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Debit.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Debit.assigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Debit.localized' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Example
+'Sample.instanceBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Plane
+Checking Traffic
+'Ant.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Upper
+'Ant.newSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ant.recordConversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ant.homeConversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Raw
+'Ant.crossingBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ant.debitBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Reduce
+'Ant.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ant.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Visible
+'Ant.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ant.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Packed
+'Worm.readSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Geometry
+'Ant.uniqueSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ant.accessPort' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Debt
+'Ant.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ant.crossBoard' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Entry
+'Ant.play' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Stay
+'Ant.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Blocks
+Checking Runs
+'Ant.runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Main
+'Ant.localEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ant.homeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ant.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Ant.logarithmicGrowth : ∀ (T : Nat),
+  1 ≤ T → T ≤ 50 * (home T + 3) ∧ 50 ^ (record T - 2) ≤ 49 ^ (record T - 2) * T ∧ T ≤ 20 ^ (5 * record T + 1) :=
+fun T h => ⟨homeBound T, ⟨upper T h, exponentialLower T⟩⟩
+'Ant.exponentialLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ant.logarithmicGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Order
+'Ant.binaryOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Solution
+'Blank.logarithmicGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blank.binaryOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Challenge.lean:63:8: warning: declaration uses `sorry`
+Challenge.lean:69:8: warning: declaration uses `sorry`
+Clean replay passed with two intentional Challenge holes.

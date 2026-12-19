@@ -1,0 +1,102 @@
+Checking commit a0603eca7b15df71ecdde43ded05e463a30d527d (comparator.json). Uncommitted changes are excluded.
+Linux aarch64
+bubblewrap 0.12.0
+Lean (version 4.37.0, aarch64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Resolving dependencies
+Building Challenge
+⚠ [3/5] Built Challenge (766ms)
+warning: Challenge.lean:63:8: declaration uses `sorry`
+warning: Challenge.lean:69:8: declaration uses `sorry`
+Build completed successfully (5 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Blank.logarithmicGrowth, Blank.binaryOrder, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+✔ [23/65] Built Search (397ms)
+✔ [25/65] Built Plane (597ms)
+ℹ [27/65] Built Debit (549ms)
+info: Debit.lean:248:0: 'Debit.partition' depends on axioms: [propext]
+info: Debit.lean:249:0: 'Debit.ownership' depends on axioms: [propext, Quot.sound]
+info: Debit.lean:250:0: 'Debit.crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Debit.lean:251:0: 'Debit.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Debit.lean:252:0: 'Debit.tailRights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Debit.lean:253:0: 'Debit.prepared' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Debit.lean:254:0: 'Debit.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Debit.lean:255:0: 'Debit.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Debit.lean:256:0: 'Debit.assigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Debit.lean:257:0: 'Debit.localized' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [29/65] Built Upper (899ms)
+info: Upper.lean:150:0: 'Ant.newSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Upper.lean:151:0: 'Ant.recordConversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Upper.lean:152:0: 'Ant.homeConversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [31/65] Built Traffic (876ms)
+info: Traffic.lean:139:0: 'Ant.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [33/65] Built Raw (777ms)
+info: Raw.lean:145:0: 'Ant.crossingBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Raw.lean:146:0: 'Ant.debitBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [35/65] Built Reduce (1.8s)
+info: Reduce.lean:80:0: 'Ant.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Reduce.lean:81:0: 'Ant.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [37/65] Built Visible (2.1s)
+info: Visible.lean:141:0: 'Ant.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Visible.lean:142:0: 'Ant.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/65] Built Root1 (6.0s)
+info: Root1.lean:9:0: 'Worm.root1' does not depend on any axioms
+ℹ [41/65] Built Root0 (6.6s)
+info: Root0.lean:9:0: 'Worm.root0' does not depend on any axioms
+ℹ [43/65] Built Check (148ms)
+info: Check.lean:29:0: 'Worm.root' does not depend on any axioms
+info: Check.lean:30:0: 'Worm.maskCoverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:31:0: 'Worm.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:32:0: 'Worm.finiteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:33:0: 'Worm.attained' does not depend on any axioms
+ℹ [45/65] Built Packed (177ms)
+info: Packed.lean:54:0: 'Worm.readSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [47/65] Built Geometry (8.7s)
+info: Geometry.lean:68:0: 'Ant.uniqueSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Geometry.lean:69:0: 'Ant.accessPort' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [49/65] Built Debt (350ms)
+info: Debt.lean:142:0: 'Ant.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Debt.lean:143:0: 'Ant.crossBoard' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [51/65] Built Entry (371ms)
+info: Entry.lean:150:0: 'Ant.play' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [53/65] Built Stay (369ms)
+info: Stay.lean:166:0: 'Ant.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [55/65] Built Blocks (298ms)
+ℹ [57/65] Built Runs (549ms)
+info: Runs.lean:148:0: 'Ant.runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [59/65] Built Main (355ms)
+info: Main.lean:142:0: 'Ant.localEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Main.lean:143:0: 'Ant.homeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Main.lean:144:0: 'Ant.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Main.lean:166:0: theorem Ant.logarithmicGrowth : ∀ (T : Nat),
+  1 ≤ T → T ≤ 50 * (home T + 3) ∧ 50 ^ (record T - 2) ≤ 49 ^ (record T - 2) * T ∧ T ≤ 20 ^ (5 * record T + 1) :=
+fun T h => ⟨homeBound T, ⟨upper T h, exponentialLower T⟩⟩
+info: Main.lean:167:0: 'Ant.exponentialLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Main.lean:168:0: 'Ant.logarithmicGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [61/65] Built Order (163ms)
+info: Order.lean:29:0: 'Ant.binaryOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [63/65] Built Solution (133ms)
+info: Solution.lean:16:0: 'Blank.logarithmicGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:17:0: 'Blank.binaryOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (65 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Blank.logarithmicGrowth, Blank.binaryOrder, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl _private.Root1.0.Worm.root1._proof_1_1: lean4lean took 7497
+[anonymous]:thmDecl _private.Root0.0.Worm.root0._proof_1_1: lean4lean took 7917
+checked 5066 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: stats: phases: parse 0.1s (index 0.0s), check 7.5s
+con-leche: stats: check pool: 7.528s wall, 4 workers, 5070 records, busy 19.361s (64.2%); tail 5.205s after the last start, 4 busy then, 10.071s worker-time in it (48.3%)
+con-leche: stats: peak RSS 2.11 GiB
+con-leche: accepted 5069 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: accepted 5069 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

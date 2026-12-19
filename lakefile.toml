@@ -1,0 +1,73 @@
+name = "blankwalk"
+version = "0.1.0"
+defaultTargets = ["Solution", "Challenge", "Example"]
+moreLeanArgs = ["-s65536"]
+
+[[lean_lib]]
+name = "Blocks"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Check"
+
+[[lean_lib]]
+name = "Debit"
+
+[[lean_lib]]
+name = "Debt"
+
+[[lean_lib]]
+name = "Entry"
+
+[[lean_lib]]
+name = "Example"
+
+[[lean_lib]]
+name = "Geometry"
+
+[[lean_lib]]
+name = "Main"
+
+[[lean_lib]]
+name = "Order"
+
+[[lean_lib]]
+name = "Packed"
+
+[[lean_lib]]
+name = "Plane"
+
+[[lean_lib]]
+name = "Raw"
+
+[[lean_lib]]
+name = "Reduce"
+
+[[lean_lib]]
+name = "Root0"
+
+[[lean_lib]]
+name = "Root1"
+
+[[lean_lib]]
+name = "Runs"
+
+[[lean_lib]]
+name = "Search"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Stay"
+
+[[lean_lib]]
+name = "Traffic"
+
+[[lean_lib]]
+name = "Upper"
+
+[[lean_lib]]
+name = "Visible"
