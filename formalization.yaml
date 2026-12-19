@@ -27,7 +27,30 @@ sources:
     type: original-proof
     relationship: other
     location: "Solution.lean"
-    note: "First presented by this formalization, to our knowledge. PROOF.md gives the written account of the same argument. The logarithmic lower order was already implied by the separated clock theorem listed below."
+    note: >-
+      To our knowledge this repository, public since commit
+      17fe265ad777d11754aad37fab2c618532fbbbe6, is the first presentation of
+      three results for the blank RRRLL walk, namely the logarithmic upper bound
+      on the record, the home-time bound H ≥ T/50 − 3 and the combined
+      logarithmic order. The lower order alone is not new. It was already
+      implied by the separated clock theorem listed below. The inequality
+      T ≤ 20^(5M+1) is a direct proof of that order with explicit constants.
+      PROOF.md gives the written account, adapted from the unpublished internal
+      draft listed next.
+  - title: "How far can a blank RRRLL ant get? (internal draft)"
+    type: other
+    relationship: other
+    location: "Unpublished project file logarithmic/PROOF.md, SHA-256 bb04dbbbd7bb446027379f8a12868b2d2b63258472ad345388a42b5113f0342b"
+    note: >-
+      Internal working draft, not an earlier presentation. OpenAI GPT-6.3 Astra
+      (Codex) wrote it for this project on 18 December 2026 in session
+      01a28759-5e20-7f43-995c-1f35ed1a2232. It is marked as a private argument
+      for review and was never shared outside the project. It contains written
+      arguments for the home-time and upper bounds formalized here, and a
+      different argument for the lower order. Its extensions to other starting
+      boards, rules and time windows are not claimed here. A revised private
+      copy of the same day has SHA-256
+      5508a9b5db65d0775b3d88aaf19e684890d3a6a6aa945cbc5738ee263f874544.
   - title: "Optimal separated clocks for cyclic Langton ants"
     authors: ["Josh Miller"]
     type: paper

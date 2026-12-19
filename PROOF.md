@@ -1,6 +1,6 @@
 # How far can a blank RRRLL ant get?
 
-Josh Miller · Wander · Adapted mathematical account
+Josh Miller · Wander · Mathematical account, adapted from an unpublished internal draft of this project ([source record](formalization.yaml))
 
 Start north at the origin of the square lattice. Each site independently cycles through three right turns followed by two left turns, initially at the first right. Each tick reads the current site, advances its counter, turns a quarter turn and moves one unit. Write X_t for the position after t ticks and H(T) for the number of times at t = 0,…,T−1 when the unit face to the right of the incoming heading is the original such face.
 
